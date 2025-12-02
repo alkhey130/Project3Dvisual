@@ -1,0 +1,7 @@
+numpy
+matplotlib
+plotly
+scipy
+pillow
+flask
+imageio
